@@ -1,0 +1,5 @@
+{
+  "name": "Simple Period Tracker",
+  "description": "A minimal, mobile-friendly period tracker with no login required.",
+  "requestFramePermissions": []
+}
